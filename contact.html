@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit on mobile phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and Join Us | MZ Fitness</title>
+  <!-- Bootstrap first, then our own style -->
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU (same on every page) =====
+       sticky-top keeps it at the top when you scroll -->
+  <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MZ Fitness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About Us</a>
+          <a class="nav-link" href="services.html">Services &amp; Trainers</a>
+          <a class="nav-link" href="plans.html">Plans</a>
+          <a class="btn btn-rose" href="contact.html">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN: the content of this page ===== -->
+  <main>
+    <!-- Page banner: a photo with the page title on top -->
+    <section class="banner" style="--photo: url('https://images.unsplash.com/photo-1758875569256-f37c438cac65?w=1600&amp;q=80')">
+      <div class="container">
+        <h1>Join MZ Fitness</h1>
+        <p class="lead mb-0">Send the form to join, or just to ask us something.</p>
+      </div>
+    </section>
+
+    <section class="container space">
+      <div class="row g-4 g-lg-5">
+        <!-- Left side: the form -->
+        <div class="col-lg-7">
+          <h2>Join or ask a question</h2>
+          <!-- script.js checks this form and shows a message -->
+          <form id="join-form" class="form-box" novalidate>
+            <label for="name" class="form-label">Full name</label>
+            <input type="text" id="name" class="form-control mb-3" autocomplete="name">
+
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" id="email" class="form-control mb-3" autocomplete="email">
+
+            <label for="plan" class="form-label">Membership plan</label>
+            <select id="plan" class="form-select mb-3">
+              <option value="">Choose one</option>
+              <option value="Basic">Basic</option>
+              <option value="Premium">Premium</option>
+              <option value="Elite">Elite</option>
+              <option value="Question">I only have a question</option>
+            </select>
+
+            <label for="question" class="form-label">Your question (optional)</label>
+            <textarea id="question" class="form-control mb-3" rows="4"></textarea>
+
+            <button type="submit" class="btn btn-plum w-100">Send</button>
+            <!-- d-none hides this box until there is a message -->
+            <p id="form-message" class="alert d-none mt-3 mb-0" role="status"></p>
+          </form>
+        </div>
+
+        <!-- Right side: sample contact details -->
+        <div class="col-lg-5">
+          <h2>Visit us</h2>
+          <img src="https://images.unsplash.com/photo-1649068618811-9f3547ef98fc?w=900&amp;q=80" class="photo mb-4" alt="Inside the gym">
+          <p><strong>Address</strong><br>123 Sample Street, Your City</p>
+          <p><strong>Phone</strong><br>0300 0000000</p>
+          <p><strong>Email</strong><br>info@mzfitness.example</p>
+          <p><strong>Open every day</strong><br>6 am to 11 pm</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-logo">MZ Fitness</p>
+          <p>A friendly gym for every fitness level.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="services.html">Services &amp; Trainers</a></p>
+          <p><a href="plans.html">Membership Plans</a></p>
+          <p><a href="contact.html">Contact / Join Us</a></p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p>123 Sample Street, Your City</p>
+          <p>0300 0000000</p>
+          <p>Open every day<br>6 am to 11 pm</p>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0">&copy; 2026 MZ Fitness. Student project by Zainab Ali and Maheen Kaleem. Photos from Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- jQuery, then Bootstrap, then our own JavaScript -->
+  <script src="jquery.min.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

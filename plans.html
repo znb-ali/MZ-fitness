@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit on mobile phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership Plans | MZ Fitness</title>
+  <!-- Bootstrap first, then our own style -->
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU (same on every page) =====
+       sticky-top keeps it at the top when you scroll -->
+  <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MZ Fitness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About Us</a>
+          <a class="nav-link" href="services.html">Services &amp; Trainers</a>
+          <a class="nav-link active" href="plans.html">Plans</a>
+          <a class="btn btn-rose" href="contact.html">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN: the content of this page ===== -->
+  <main>
+    <!-- Page banner: a photo with the page title on top -->
+    <section class="banner" style="--photo: url('https://images.unsplash.com/photo-1775993699105-4d18bcac7e54?w=1600&amp;q=80')">
+      <div class="container">
+        <h1>Membership plans</h1>
+        <p class="lead mb-0">Pay monthly. Pick the plan that fits how you train.</p>
+      </div>
+    </section>
+
+    <section class="container space">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="plan">
+            <h2>Basic</h2>
+            <p>For training on your own</p>
+            <p class="price">Rs. 3,000 <small>/ month</small></p>
+            <ul>
+              <li>Weights and machines</li>
+              <li>Changing room and locker</li>
+            </ul>
+            <a href="contact.html" class="btn btn-plum w-100">Join Basic</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="plan plan-dark">
+            <h2>Premium</h2>
+            <p>For strength and stamina</p>
+            <p class="price">Rs. 5,000 <small>/ month</small></p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Treadmills, bikes and cardio area</li>
+            </ul>
+            <a href="contact.html" class="btn btn-rose w-100">Join Premium</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="plan">
+            <h2>Elite</h2>
+            <p>For personal guidance</p>
+            <p class="price">Rs. 9,000 <small>/ month</small></p>
+            <ul>
+              <li>Everything in Premium</li>
+              <li>Your own personal trainer</li>
+            </ul>
+            <a href="contact.html" class="btn btn-plum w-100">Join Elite</a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 mb-0">Prices are samples for our project. Not sure which plan to pick? <a href="contact.html">Ask us</a>.</p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-logo">MZ Fitness</p>
+          <p>A friendly gym for every fitness level.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="services.html">Services &amp; Trainers</a></p>
+          <p><a href="plans.html">Membership Plans</a></p>
+          <p><a href="contact.html">Contact / Join Us</a></p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p>123 Sample Street, Your City</p>
+          <p>0300 0000000</p>
+          <p>Open every day<br>6 am to 11 pm</p>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0">&copy; 2026 MZ Fitness. Student project by Zainab Ali and Maheen Kaleem. Photos from Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- jQuery, then Bootstrap, then our own JavaScript -->
+  <script src="jquery.min.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
