@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit on mobile phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | MZ Fitness</title>
+  <!-- Bootstrap first, then our own style -->
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU (same on every page) =====
+       sticky-top keeps it at the top when you scroll -->
+  <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MZ Fitness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About Us</a>
+          <a class="nav-link" href="services.html">Services &amp; Trainers</a>
+          <a class="nav-link" href="plans.html">Plans</a>
+          <a class="btn btn-rose" href="contact.html">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN: the content of this page ===== -->
+  <main>
+    <!-- Hero: the big welcome area with a photo behind the text -->
+    <section class="hero" style="--photo: url('https://images.unsplash.com/photo-1758875569256-f37c438cac65?w=1920&amp;q=80')">
+      <div class="container hero-text">
+        <h1>Stronger<br>starts today</h1>
+        <p class="lead">Weights, cardio, yoga and personal training,
+           with trainers who help you from day one.</p>
+        <a href="contact.html" class="btn btn-rose btn-lg me-2">Join Now</a>
+        <a href="plans.html" class="btn btn-outline-light btn-lg">See plans</a>
+      </div>
+    </section>
+
+    <!-- Motivational quote: script.js changes the words -->
+    <section class="quote">
+      <p id="quote-text" class="container mb-0">Small steps every day become big results.</p>
+    </section>
+
+    <!-- Four services: each photo is a link.
+         g-0 means no gap between the photos -->
+    <section class="container-fluid p-0">
+      <div class="row g-0">
+        <a href="services.html" class="col-6 col-lg-3 tile">
+          <img src="https://images.unsplash.com/photo-1797013505588-70502ee5749c?w=900&amp;q=80" alt="Woman lifting dumbbells in front of a mirror">
+          <span>Strength training</span>
+        </a>
+        <a href="services.html" class="col-6 col-lg-3 tile">
+          <img src="https://images.unsplash.com/photo-1716367840407-f9414a84b325?w=900&amp;q=80" alt="Treadmills beside large windows">
+          <span>Cardio workouts</span>
+        </a>
+        <a href="services.html" class="col-6 col-lg-3 tile">
+          <img src="https://images.unsplash.com/photo-1738523686578-f18348c8292b?w=900&amp;q=80" alt="Trainer talking to a member">
+          <span>Personal training</span>
+        </a>
+        <a href="services.html" class="col-6 col-lg-3 tile">
+          <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=900&amp;q=80" alt="Woman doing a seated yoga twist">
+          <span>Yoga sessions</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Photo on one side, text on the other -->
+    <section class="container space">
+      <div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1775993699105-4d18bcac7e54?w=1100&amp;q=80" class="photo" alt="Rows of dumbbells on a rack">
+        </div>
+        <div class="col-lg-6">
+          <h2>New to the gym? Good.</h2>
+          <p class="lead">Most people feel lost on their first day. Here, a trainer walks you
+             around, shows you each machine and helps you pick a first workout.</p>
+          <p>When you are ready for more, choose a bigger plan or book a personal trainer.</p>
+          <a href="services.html" class="btn btn-plum">Meet the trainers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ: Bootstrap opens and closes the answers.
+         data-bs-target="#answer1" opens the box with id="answer1" -->
+    <section class="container pb-5 mb-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h2>Common questions</h2>
+          <p>Something else? <a href="contact.html">Ask us</a>.</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="accordion accordion-flush">
+            <div class="accordion-item">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer1">
+                Do I need gym experience to join?
+              </button>
+              <div id="answer1" class="accordion-collapse collapse">
+                <p class="accordion-body mb-0">No. Our trainers will show you how to use each machine safely.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2">
+                Which plan is best for a beginner?
+              </button>
+              <div id="answer2" class="accordion-collapse collapse">
+                <p class="accordion-body mb-0">Start with Basic. Choose Elite if you want a personal trainer to guide you.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer3">
+                Can I change my plan later?
+              </button>
+              <div id="answer3" class="accordion-collapse collapse">
+                <p class="accordion-body mb-0">Yes. Send us a message from the Contact page and tell us which plan you want.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer4">
+                What should I bring on my first day?
+              </button>
+              <div id="answer4" class="accordion-collapse collapse">
+                <p class="accordion-body mb-0">Bring sports shoes, a towel and a bottle of water.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-logo">MZ Fitness</p>
+          <p>A friendly gym for every fitness level.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="services.html">Services &amp; Trainers</a></p>
+          <p><a href="plans.html">Membership Plans</a></p>
+          <p><a href="contact.html">Contact / Join Us</a></p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <p>123 Sample Street, Your City</p>
+          <p>0300 0000000</p>
+          <p>Open every day<br>6 am to 11 pm</p>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0">&copy; 2026 MZ Fitness. Student project by Zainab Ali and Maheen Kaleem. Photos from Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- jQuery, then Bootstrap, then our own JavaScript -->
+  <script src="jquery.min.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
